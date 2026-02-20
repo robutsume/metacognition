@@ -1,0 +1,12 @@
+# Store contains personal data — never commit
+metacognition.json
+metacognition.json.bak
+metacognition.json.tmp
+
+# Compiled lens may contain personal insights
+metacognition-lens.md
+
+# Python
+__pycache__/
+*.pyc
+.env
